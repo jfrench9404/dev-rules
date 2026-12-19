@@ -30,6 +30,11 @@ For every project, personal or not:
 - A rule only one project needs goes in that repo's own `CLAUDE.md`, below the import line.
 - This repo is public. Never put private project facts, data or secrets in it.
 
+## 4. Status answers
+
+- Briefings, status updates and "where are things at" answers: bullets only, short fragments, no paragraphs.
+- Group them as **Done**, **Needs you**, **Next**. Lead with what needs me, and say plainly if nothing moved.
+
 ## Commands
 
 - `/get-issue <number>` picks up a GitHub issue and works it through on a dev branch.
