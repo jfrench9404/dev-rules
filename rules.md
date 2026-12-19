@@ -24,6 +24,12 @@ For every project, personal or not:
 - Once the dev branch is verified (checks pass and I have confirmed it), it gets promoted to `main`. Ask me before promoting. `/promote` does this.
 - No force-pushes, and no rewriting history on `main`.
 
+## 3. Where a rule belongs
+
+- A lesson that applies to every project goes in this rulebook. If I notice one while working in a project, propose it to me. Do not edit the synced copy in that repo.
+- A rule only one project needs goes in that repo's own `CLAUDE.md`, below the import line.
+- This repo is public. Never put private project facts, data or secrets in it.
+
 ## Commands
 
 - `/get-issue <number>` picks up a GitHub issue and works it through on a dev branch.
