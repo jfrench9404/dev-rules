@@ -6,7 +6,7 @@ My rulebook and slash commands for Claude Code, kept in one place and copied int
 
 | File | Purpose |
 | --- | --- |
-| `rules.md` | The always-on rules: privacy, the dev branch workflow, where a rule belongs, and how status is reported |
+| `rules.md` | The always-on rules: privacy, the dev branch workflow, where a rule belongs, and how status is reported, and how a session ends |
 | `skills/<name>/SKILL.md` | One slash command each; the folder name is the command |
 | `sync.sh` | Copies the rules and commands into a repo, or into `~/.claude` |
 | `CLAUDE.md` | Loads the rules when working in this repo, and explains the layout to Claude |
@@ -19,6 +19,7 @@ My rulebook and slash commands for Claude Code, kept in one place and copied int
 | `/privacy-check` | Asks whether private information is involved, then lays out the project's privacy features and records them in `PRIVACY.md` |
 | `/promote` | Verifies the dev branch, shows what is going to `main`, and merges it once I say yes |
 | `/new-project` | Sets up a new project: privacy questions first, then the dev branch, synced rulebook, project notes and a `tracked-project` session so the briefings include it |
+| `/wrap-up` | Closes a session: ties up loose ends, then delivers a PDF status report (overall status plus a section per project) |
 
 ## Two layers
 
