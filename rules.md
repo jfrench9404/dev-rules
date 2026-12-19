@@ -35,9 +35,16 @@ For every project, personal or not:
 - Briefings, status updates and "where are things at" answers: bullets only, short fragments, no paragraphs.
 - Group them as **Done**, **Needs you**, **Next**. Lead with what needs me, and say plainly if nothing moved.
 
+## 5. End every session cleanly
+
+- Before a session ends, get to a clean stopping point: finish the work or park it cleanly and push it. Nothing half-built, nothing mid-feature, nothing waiting on me to continue.
+- Anything only I can do goes in a short **Needs you** list, not left hanging.
+- End with a PDF status report (overall status, then a section per project). `/wrap-up` does it.
+
 ## Commands
 
 - `/get-issue <number>` picks up a GitHub issue and works it through on a dev branch.
 - `/privacy-check` runs the privacy review from rule 1.
 - `/promote` verifies the dev branch and promotes it to `main`.
 - `/new-project` sets up a new project: privacy questions, dev branch, synced rulebook, notes, tracked session.
+- `/wrap-up` closes a session: ties up loose ends and delivers a PDF status report.
