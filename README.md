@@ -19,6 +19,13 @@ My rulebook and slash commands for Claude Code, kept in one place and copied int
 | `/privacy-check` | Asks whether private information is involved, then lays out the project's privacy features and records them in `PRIVACY.md` |
 | `/promote` | Verifies the dev branch, shows what is going to `main`, and merges it once I say yes |
 
+## Two layers
+
+- **Shared:** this repo. General habits that apply to every project, nothing project-specific. It is public, so nothing private goes in it.
+- **Project:** each repo's own `CLAUDE.md`, below the `@.claude/dev-rules.md` import line. What the project is, where it stands, and rules only it needs. `sync.sh` only appends the import line, so these survive a re-sync.
+
+A change here reaches a project only when you re-sync that repo and merge the result.
+
 ## Using it
 
 Claude Code on the web only sees what is committed in the repo it cloned, so each repo needs its own synced copy.
