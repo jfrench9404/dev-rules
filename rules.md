@@ -35,3 +35,4 @@ For every project, personal or not:
 - `/get-issue <number>` picks up a GitHub issue and works it through on a dev branch.
 - `/privacy-check` runs the privacy review from rule 1.
 - `/promote` verifies the dev branch and promotes it to `main`.
+- `/new-project` sets up a new project: privacy questions, dev branch, synced rulebook, notes, tracked session.
