@@ -6,7 +6,7 @@ My rulebook and slash commands for Claude Code, kept in one place and copied int
 
 | File | Purpose |
 | --- | --- |
-| `rules.md` | The always-on rules: privacy, the dev branch workflow, where a rule belongs, how status is reported, and how a session ends |
+| `rules.md` | The always-on rules: privacy, the dev branch workflow, where a rule belongs, how status is reported and pull requests are named, and how a session ends |
 | `skills/<name>/SKILL.md` | One slash command each; the folder name is the command |
 | `sync.sh` | Copies the rules and commands into a repo, or into `~/.claude` |
 | `CLAUDE.md` | Loads the rules when working in this repo, and explains the layout to Claude |
