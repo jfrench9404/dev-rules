@@ -11,7 +11,7 @@ Close this session at a good stopping point so I can move on with my day. Keep i
 3. **Build the PDF.**
    - Page 1: a one-line headline, at most four overview bullets, then a **Things you need to do** table with columns Project, What to do, About. One row per action, grouped by project, short enough to fit on the page. Name every PR with its repo and what it does (rule 4).
    - Page 2: a table of projects with status and what is open, then one section per project, **grouped**. Group projects by the `group:<name>` tag on their session, in this order: `company`, `personal`, `research`; anything untagged goes under "Other". Put each group's name as a heading. Display names for groups belong in the report only, never in this repo.
-   - Each project section: **Done**, **Working on**, **Needs you**, then **Next session should tackle** (numbered, 3 to 5 items, in order).
+   - Each project section: **Done**, **Working on**, **Needs you**, then **Next session should tackle** (numbered, 3 to 5 items, in order). If the project has agent sessions (rule 6: they share the project's own tag and carry an `agent:<kind>` tag), add one line each under **Working on**: the job, its state and its main finding.
    - Bullets, short fragments, dated. Use whatever PDF tool is available (the pdf skill, or reportlab or similar).
    - No secrets, tokens or real personal data in it. It is private: never commit it to a repo, and never put it in a public one. Save it in the session's scratchpad or working folder only.
 4. **Deliver it.** Send me the file with a one-line caption.

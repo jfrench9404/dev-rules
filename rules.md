@@ -42,6 +42,12 @@ For every project, personal or not:
 - Anything only I can do goes in a short **Needs you** list, not left hanging.
 - End with a PDF status report: a to-do table on page 1, then a section per project, grouped, each with what the next session should tackle. `/wrap-up` does it.
 
+## 6. Agents get their own sessions
+
+- When a project uses an agent to do separate work (research, a long job, a dedicated helper), it runs in its own session under the project: titled with the project name and the job, tagged with the project's own tag plus `agent:<kind>`. Do not tag it `tracked-project`; it is part of its project, not a new one.
+- Ordinary tasks (a feature, a chart, a fix) stay in the project's main session. Do not spin up a session for them.
+- Reports and briefings list a project's agent sessions under it, one line each. If a session cannot be nested under the main one, the shared project tag does the grouping.
+
 ## Commands
 
 - `/get-issue <number>` picks up a GitHub issue and works it through on a dev branch.
