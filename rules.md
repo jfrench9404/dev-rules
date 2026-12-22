@@ -34,13 +34,13 @@ For every project, personal or not:
 
 - Briefings, status updates and "where are things at" answers: bullets only, short fragments, no paragraphs.
 - Group them as **Done**, **Needs you**, **Next**. Lead with what needs me, and say plainly if nothing moved.
-- Every time you mention a pull request or issue number, in any reply, say which repo it is in and what it does, in a few words. Never a bare "PR 3". Write "ai-secretary PR 3 (adds the shared rulebook)".
+- Every time you mention a pull request or issue number, in any reply, say which repo it is in and what it does, in a few words. Never a bare "PR 3". Write "my-app PR 3 (adds the shared rulebook)".
 
 ## 5. End every session cleanly
 
 - Before a session ends, get to a clean stopping point: finish the work or park it cleanly and push it. Nothing half-built, nothing mid-feature, nothing waiting on me to continue.
 - Anything only I can do goes in a short **Needs you** list, not left hanging.
-- End with a PDF status report (overall status, then a section per project). `/wrap-up` does it.
+- End with a PDF status report: a to-do table on page 1, then a section per project, grouped, each with what the next session should tackle. `/wrap-up` does it.
 
 ## Commands
 

@@ -18,8 +18,8 @@ My rulebook and slash commands for Claude Code, kept in one place and copied int
 | `/get-issue <number>` | Reads a GitHub issue, restates it, implements it on a dev branch, verifies it and reports back |
 | `/privacy-check` | Asks whether private information is involved, then lays out the project's privacy features and records them in `PRIVACY.md` |
 | `/promote` | Verifies the dev branch, shows what is going to `main`, and merges it once I say yes |
-| `/new-project` | Sets up a new project: privacy questions first, then the dev branch, synced rulebook, project notes and a `tracked-project` session so the briefings include it |
-| `/wrap-up` | Closes a session: ties up loose ends, then delivers a PDF status report (overall status plus a section per project) |
+| `/new-project` | Sets up a new project: privacy questions first, then the dev branch, synced rulebook, project notes and a `tracked-project` session (with its `group:` tag) so the briefings include it |
+| `/wrap-up` | Closes a session: ties up loose ends, then delivers a PDF status report (to-do table on page 1, then a grouped section per project with what the next session should tackle) |
 
 ## Two layers
 
