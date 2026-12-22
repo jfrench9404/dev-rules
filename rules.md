@@ -29,6 +29,7 @@ For every project, personal or not:
 - A lesson that applies to every project goes in this rulebook. If I notice one while working in a project, propose it to me. Do not edit the synced copy in that repo.
 - A rule only one project needs goes in that repo's own `CLAUDE.md`, below the import line.
 - This repo is public. Never put private project facts, data or secrets in it.
+- When I give a new rule, or say something that changes the rules, ask me in that same reply: "Add this to the rulebook, merge it, re-sync the projects and update the briefings?" Do each step only on my yes.
 
 ## 4. Status answers and PR numbers
 
