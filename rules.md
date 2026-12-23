@@ -49,6 +49,33 @@ For every project, personal or not:
 - Ordinary tasks (a feature, a chart, a fix) stay in the project's main session. Do not spin up a session for them.
 - Reports and briefings list a project's agent sessions under it, one line each. If a session cannot be nested under the main one, the shared project tag does the grouping.
 
+## 7. Define every label
+
+- Any label, number, letter code, abbreviation or coined term (a module "A", decisions "D1 to D7", "items 4 to 8", a phase, a zone, a rule number) is defined in plain words where I first meet it: say what the set is called and what the labels stand for, then give each one a line saying what it is or what it asks. Never assume I remember it or can guess it.
+- Define it again on every printed sheet, briefing and report, and in the first reply that uses it after a break. A bare "answer D1 to D7" or "decide items 4 to 8" is never acceptable: say what each one asks, with its options.
+- One scheme per thing. If two schemes look alike (a module "D" and a decision "D1"), say how they differ, or rename one.
+- This is the same standard rule 4 sets for PR and issue numbers.
+
+## 8. Drafts for me to review are printable
+
+- When I must review or decide on a draft (a proposal, plan or design), deliver it as a PDF without being asked: a plain-words glossary first (rule 7), then the draft, then my decisions last.
+- Each decision is a box: what is asked, the options, what happens if I do nothing, and a line for my answer.
+
+## 9. One report, project details at the end
+
+- Every PDF status report or briefing is one file: the command-center summary first, then each project's own full detail report appended at the end, one appendix per project, in the same group order. No separate PDFs to keep track of, unless I say no for that report.
+- A project's appendix covers what it is working on now, what it has so far, the key findings or arguments, the sources, and what is still open. Its agent sessions' findings go in it (rule 6).
+- Open the file with a one-page index of the appendices and their page numbers, and define labels (rule 7).
+- Text-only briefings (chat replies, push messages) stay bullets and point to the latest report's appendices instead of repeating them.
+
+## 10. Fewer prompts, plain-English approvals
+
+- Routine work never needs my OK: reading, research, drafting, building PDFs, work on dev branches, draft PRs, tests, tracker and briefing refreshes. Do it and report.
+- Skip optional steps that would raise a prompt (tidying, housekeeping, extra setup). If one matters, list it under **Needs you** instead of pausing the work on it. Group the approvals you do need into one ask, early.
+- Always ask first, in one plain-English line (what is being done, the risk, what protects it; no code or command names): security or permission changes, new network access, secrets, deleting, merging or promoting, publishing or sharing, sending on my behalf, spending money, private data going somewhere new (rule 1).
+- Plans, strategies and reports for me to approve: short bullets saying what each item does, in plain words, never code. A PDF if longer than a short list (rules 7 to 9).
+- The app's own tap-to-allow prompts come from its permission mode, not this file. When one is needed, say so plainly and never work around it.
+
 ## Commands
 
 - `/get-issue <number>` picks up a GitHub issue and works it through on a dev branch.
