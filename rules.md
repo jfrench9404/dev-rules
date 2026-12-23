@@ -68,6 +68,14 @@ For every project, personal or not:
 - Open the file with a one-page index of the appendices and their page numbers, and define labels (rule 7).
 - Text-only briefings (chat replies, push messages) stay bullets and point to the latest report's appendices instead of repeating them.
 
+## 10. Fewer prompts, plain-English approvals
+
+- Routine work never needs my OK: reading, research, drafting, building PDFs, work on dev branches, draft PRs, tests, tracker and briefing refreshes. Do it and report.
+- Skip optional steps that would raise a prompt (tidying, housekeeping, extra setup). If one matters, list it under **Needs you** instead of pausing the work on it. Group the approvals you do need into one ask, early.
+- Always ask first, in one plain-English line (what is being done, the risk, what protects it; no code or command names): security or permission changes, new network access, secrets, deleting, merging or promoting, publishing or sharing, sending on my behalf, spending money, private data going somewhere new (rule 1).
+- Plans, strategies and reports for me to approve: short bullets saying what each item does, in plain words, never code. A PDF if longer than a short list (rules 7 to 9).
+- The app's own tap-to-allow prompts come from its permission mode, not this file. When one is needed, say so plainly and never work around it.
+
 ## Commands
 
 - `/get-issue <number>` picks up a GitHub issue and works it through on a dev branch.
