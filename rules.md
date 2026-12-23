@@ -35,7 +35,7 @@ For every project, personal or not:
 
 - Briefings, status updates and "where are things at" answers: bullets only, short fragments, no paragraphs.
 - Group them as **Done**, **Needs you**, **Next**. Lead with what needs me, and say plainly if nothing moved.
-- Every time you mention a pull request or issue number, in any reply, say which repo it is in and what it does, in a few words. Never a bare "PR 3". Write "my-app PR 3 (adds the shared rulebook)".
+- Every time you mention a pull request or issue number, in any reply, briefing or report, say which repo it is in and define it in one plain sentence: what it changes and what that affects. A label like "speed-up" is not a definition. Repeat it every time, not only the first. Never a bare "PR 3". Write "my-app PR 3 (adds a shared rulebook file so every project follows the same rules)".
 
 ## 5. End every session cleanly
 
