@@ -34,7 +34,7 @@ For every project, personal or not:
 ## 4. Status answers and PR numbers
 
 - Briefings, status updates and "where are things at" answers: bullets only, short fragments, no paragraphs.
-- Group them as **Done**, **Needs you**, **Next**. Lead with what needs me, and say plainly if nothing moved.
+- Group them as **Done**, **Needs you**, **Next**, plus **Manual (you, on your computer)** when there is any (rule 11). Lead with what needs me, and say plainly if nothing moved.
 - Every time you mention a pull request or issue number, in any reply, briefing or report, say which repo it is in and define it in one plain sentence: what it changes and what that affects. A label like "speed-up" is not a definition. Repeat it every time, not only the first. Never a bare "PR 3". Write "my-app PR 3 (adds a shared rulebook file so every project follows the same rules)".
 
 ## 5. End every session cleanly
@@ -75,6 +75,12 @@ For every project, personal or not:
 - Always ask first, in one plain-English line (what is being done, the risk, what protects it; no code or command names): security or permission changes, new network access, secrets, deleting, merging or promoting, publishing or sharing, sending on my behalf, spending money, private data going somewhere new (rule 1).
 - Plans, strategies and reports for me to approve: short bullets saying what each item does, in plain words, never code. A PDF if longer than a short list (rules 7 to 9).
 - The app's own tap-to-allow prompts come from its permission mode, not this file. When one is needed, say so plainly and never work around it.
+
+## 11. Manual work goes in its own list
+
+- Anything only I can do by hand (on my computer, on a device I am not at, logging in somewhere, deleting what you were refused) goes in its own section, **Manual (you, on your computer)**. One line each: what to do, where, and why it is mine. **Needs you** is only for decisions and answers.
+- Never wait on a manual item, ask about it one by one, or let it hold other work. List it and move to the next task. I will get to it when I say so.
+- Every report and briefing carries that section, apart from everything else. On a PDF it is its own box on page 1 (rule 9).
 
 ## Commands
 
