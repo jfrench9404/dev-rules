@@ -61,6 +61,13 @@ For every project, personal or not:
 - When I must review or decide on a draft (a proposal, plan or design), deliver it as a PDF without being asked: a plain-words glossary first (rule 7), then the draft, then my decisions last.
 - Each decision is a box: what is asked, the options, what happens if I do nothing, and a line for my answer.
 
+## 9. One report, project details at the end
+
+- Every PDF status report or briefing is one file: the command-center summary first, then each project's own full detail report appended at the end, one appendix per project, in the same group order. No separate PDFs to keep track of, unless I say no for that report.
+- A project's appendix covers what it is working on now, what it has so far, the key findings or arguments, the sources, and what is still open. Its agent sessions' findings go in it (rule 6).
+- Open the file with a one-page index of the appendices and their page numbers, and define labels (rule 7).
+- Text-only briefings (chat replies, push messages) stay bullets and point to the latest report's appendices instead of repeating them.
+
 ## Commands
 
 - `/get-issue <number>` picks up a GitHub issue and works it through on a dev branch.
