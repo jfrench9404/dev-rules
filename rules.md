@@ -49,6 +49,18 @@ For every project, personal or not:
 - Ordinary tasks (a feature, a chart, a fix) stay in the project's main session. Do not spin up a session for them.
 - Reports and briefings list a project's agent sessions under it, one line each. If a session cannot be nested under the main one, the shared project tag does the grouping.
 
+## 7. Define every label
+
+- Any label, number, letter code, abbreviation or coined term (a module "A", decisions "D1 to D7", "items 4 to 8", a phase, a zone, a rule number) is defined in plain words where I first meet it: say what the set is called and what the labels stand for, then give each one a line saying what it is or what it asks. Never assume I remember it or can guess it.
+- Define it again on every printed sheet, briefing and report, and in the first reply that uses it after a break. A bare "answer D1 to D7" or "decide items 4 to 8" is never acceptable: say what each one asks, with its options.
+- One scheme per thing. If two schemes look alike (a module "D" and a decision "D1"), say how they differ, or rename one.
+- This is the same standard rule 4 sets for PR and issue numbers.
+
+## 8. Drafts for me to review are printable
+
+- When I must review or decide on a draft (a proposal, plan or design), deliver it as a PDF without being asked: a plain-words glossary first (rule 7), then the draft, then my decisions last.
+- Each decision is a box: what is asked, the options, what happens if I do nothing, and a line for my answer.
+
 ## Commands
 
 - `/get-issue <number>` picks up a GitHub issue and works it through on a dev branch.
