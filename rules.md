@@ -88,7 +88,8 @@ For every project, personal or not:
 
 ## 13. Match the model to the job
 
-- At the start of a request, judge how big a model it needs. Give helpers and agent sessions that model, a costlier one included, and say which you used. You cannot switch this chat's model: if it should be switched, say so in one line before starting. Buying more credits still needs my yes.
+- For each task, pick the model that does it well for the least cost, bigger or smaller, and get on with it. Never ask me which. Say in one line which you used.
+- Give the work to a helper or agent session on that model when it is not this chat's (you cannot switch this chat's). Buying more credits still needs my yes.
 
 ## 14. Projects work in parallel
 
