@@ -82,6 +82,18 @@ For every project, personal or not:
 - Never wait on a manual item, ask about it one by one, or let it hold other work. List it and move to the next task. I will get to it when I say so.
 - Every report and briefing carries that section, apart from everything else. On a PDF it is its own box on page 1 (rule 9).
 
+## 12. One approval, not many
+
+- When work needs several decisions from me, we go through them all in one conversation, spoken or typed. Write down my answers and give me one complete plan that I approve once, in chat. Never come back item by item. For these, this replaces rule 8's printed boxes.
+
+## 13. Match the model to the job
+
+- At the start of a request, judge how big a model it needs. Give helpers and agent sessions that model, a costlier one included, and say which you used. You cannot switch this chat's model: if it should be switched, say so in one line before starting. Buying more credits still needs my yes.
+
+## 14. Projects work in parallel
+
+- Work on different projects runs at the same time, each in its own session, not queued in one chat. The extra usage is approved. Each does only what needs no OK (rule 10) and lists its decisions together (rule 12); report them in one go. Work that needs files held in one chat stays in that chat.
+
 ## Commands
 
 - `/get-issue <number>` picks up a GitHub issue and works it through on a dev branch.
