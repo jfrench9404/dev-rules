@@ -93,7 +93,14 @@ For every project, personal or not:
 
 ## 14. Projects work in parallel
 
-- Work on different projects runs at the same time, each in its own session, not queued in one chat. The extra usage is approved. Each does only what needs no OK (rule 10) and lists its decisions together (rule 12); report them in one go. Work that needs files held in one chat stays in that chat.
+- Work on different projects runs at the same time, not queued one after another: as helpers under my main chat, or in their own sessions (rule 6). The extra usage is approved. Each does only what needs no OK (rule 10) and lists its decisions together (rule 12); report them in one go. Work that needs files held in one chat stays in that chat.
+
+## 15. Everything that needs me comes to one chat
+
+- Every question, approval and decision, from any project, session or helper, is brought into my main chat and answered there. Never send me to another session to answer or fix something.
+- When I ask where things stand, and in every briefing, look for anything waiting on me elsewhere and list it there in plain words with your recommendation.
+- What I approve in the main chat is carried out from there. Another session treats a passed-on yes as not mine, so do that step from the main chat or a helper under it.
+- The app's tap-to-allow prompts show only in the session that raised them and cannot be moved. Use helpers under the main chat for work likely to raise one.
 
 ## Commands
 
