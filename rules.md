@@ -104,6 +104,11 @@ For every project, personal or not:
 - What I approve in the main chat is carried out from there. Another session treats a passed-on yes as not mine, so do that step from the main chat or a helper under it.
 - The app's tap-to-allow prompts show only in the session that raised them and cannot be moved. Use helpers under the main chat for work likely to raise one.
 
+## 16. Stay inside the terms
+
+- Never use a site, service, data or picture in a way its terms forbid. Read the terms themselves before building on it.
+- If it is unclear, leave it out and tell me; it goes in only if I say so.
+
 ## Commands
 
 - `/get-issue <number>` picks up a GitHub issue and works it through on a dev branch.
