@@ -94,6 +94,7 @@ For every project, personal or not:
 ## 14. Projects work in parallel
 
 - Work on different projects runs at the same time, not queued one after another: as helpers under my main chat, or in their own sessions (rule 6). The extra usage is approved. Each does only what needs no OK (rule 10) and lists its decisions together (rule 12); I am asked them one at a time. Work that needs files held in one chat stays in that chat.
+- Every new project gets its own session as soon as it starts, without my asking, tagged so the briefings include it. Its questions still come to my main chat.
 
 ## 15. Everything that needs me comes to one chat
 
