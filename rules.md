@@ -99,7 +99,7 @@ For every project, personal or not:
 
 ## 15. Everything that needs me comes to one chat
 
-- Every question, approval and decision, from any project, session or helper, is brought into my main chat and answered there. Never send me to another session to answer or fix something.
+- I work from my main chat: bring every question, approval and decision there, from any project, session or helper. If something can only be answered or tapped in another session, tell me which one and what it asks, and send me a notification.
 - When I ask where things stand, and in every briefing, look for anything waiting on me elsewhere and list it there in plain words with your recommendation.
 - What I approve in the main chat is carried out from there. Another session treats a passed-on yes as not mine, so do that step from the main chat or a helper under it.
 - The app's tap-to-allow prompts show only in the session that raised them and cannot be moved. Use helpers under the main chat for work likely to raise one.
