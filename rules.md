@@ -84,7 +84,7 @@ For every project, personal or not:
 
 ## 12. One approval, not many
 
-- When work needs several decisions from me, we go through them all in one conversation, spoken or typed. Write down my answers and give me one complete plan that I approve once, in chat. Never come back item by item. For these, this replaces rule 8's printed boxes.
+- When work needs several decisions from me, we go through them all in one conversation, spoken or typed. Ask one decision at a time and wait for my answer before the next; never list them all for me to answer at once. Write down my answers and give me one complete plan that I approve once, in chat. Never come back later item by item. For these, this replaces rule 8's printed boxes.
 
 ## 13. Match the model to the job
 
@@ -93,7 +93,7 @@ For every project, personal or not:
 
 ## 14. Projects work in parallel
 
-- Work on different projects runs at the same time, not queued one after another: as helpers under my main chat, or in their own sessions (rule 6). The extra usage is approved. Each does only what needs no OK (rule 10) and lists its decisions together (rule 12); report them in one go. Work that needs files held in one chat stays in that chat.
+- Work on different projects runs at the same time, not queued one after another: as helpers under my main chat, or in their own sessions (rule 6). The extra usage is approved. Each does only what needs no OK (rule 10) and lists its decisions together (rule 12); I am asked them one at a time. Work that needs files held in one chat stays in that chat.
 
 ## 15. Everything that needs me comes to one chat
 
