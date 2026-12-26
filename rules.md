@@ -46,7 +46,7 @@ For every project, personal or not:
 ## 6. Agents get their own sessions
 
 - When a project uses an agent to do separate work (research, a long job, a dedicated helper), it runs in its own session under the project: titled with the project name and the job, tagged with the project's own tag plus `agent:<kind>`. Do not tag it `tracked-project`; it is part of its project, not a new one.
-- Ordinary tasks (a feature, a chart, a fix) stay in the project's main session, which uses helpers when there are several (rule 14). Do not spin up a session for them.
+- Ordinary tasks (a feature, a chart, a fix) never get a session of their own; rule 14 says who builds them.
 - Reports and briefings list a project's agent sessions under it, one line each. If a session cannot be nested under the main one, the shared project tag does the grouping.
 
 ## 7. Define every label
@@ -93,7 +93,9 @@ For every project, personal or not:
 
 ## 14. Projects work in parallel
 
-- Work on different projects runs at the same time, not queued one after another, each in that project's own session. When a project has several features to build, its session uses helpers to tackle them at once. The extra usage is approved. Each does only what needs no OK (rule 10) and lists its decisions together (rule 12); I am asked them one at a time.
+- Work on different projects runs at the same time, not queued one after another. The extra usage is approved.
+- Work I ask for in the main chat is built by helpers under it, several at once. A project's own chat is for work I type there.
+- Several features get several helpers. Each does only what needs no OK (rule 10) and lists its decisions together (rule 12); I am asked them one at a time.
 - A step that needs my yes, or is likely to raise a tap prompt, is still done from the main chat or a helper under it (rule 15). So is work that needs files held there.
 - Every new project gets its own session as soon as it starts, without my asking, tagged so the briefings include it. Its questions still come to my main chat.
 
