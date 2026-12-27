@@ -116,7 +116,9 @@ For every project, personal or not:
 - Codex and Claude share a project only through its repo: `AGENTS.md` says how, `HANDOFF.md` holds the notes. Read both, and check open pull requests, before editing.
 - Claim work before doing it: push your branch and open a draft pull request naming the task and the files. If an open one already covers those files, stop and ask me.
 - Never work on the other tool's branch, and never overwrite or discard changes you did not make.
-- Before finishing work that changed the repo, add a handoff entry at the top of `HANDOFF.md`.
+- One tool owns a project at a time, and its `AGENTS.md` says which. The other reads it but does not change it unless I hand it over; copying in rulebook updates is always allowed. A new project is Claude's unless I say otherwise.
+- Claude also writes the briefings, status reports and rulebook, and reports both tools' work to me.
+- Before finishing work that changed the repo, add an entry at the top of `HANDOFF.md`: tool, status (working, done or waiting on me), task, files, verified, next, needs me. A draft pull request's title starts with the tool's name. `HANDOFF.md` never counts as an overlap.
 - Notes are technical context only, never chats, private data or keys. A note is not permission to merge, publish or widen access.
 
 ## Commands

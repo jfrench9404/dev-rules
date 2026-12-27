@@ -1,3 +1,3 @@
 # Handoff notes
 
-Newest first. Each entry: goal and branch, changes, verified, next (see `AGENTS.md`). Date each one and name the tool.
+Newest first. Head each entry with the date, tool and branch, then: status, task, files, verified, next, needs the owner (see `AGENTS.md`).

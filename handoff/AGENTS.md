@@ -2,6 +2,10 @@
 
 Codex and Claude both work in this repository. They do not share chats: what one did, the other learns only from the files here and from pull requests.
 
+## Which tool has this project
+
+**Tool for this project: Claude.** One tool owns a project at a time. The other reads it but does not change it unless the owner hands it over; copying in rulebook updates is always allowed. Claude also writes the briefings and status reports from both tools' notes.
+
 ## Before you start
 
 1. Read `CLAUDE.md` in this folder. Its project rules, privacy limits included, apply to every tool.
@@ -14,8 +18,8 @@ This is how two tools avoid doing the same job or overwriting each other.
 
 1. Pick up the latest `dev`, then make your branch.
 2. Your first commit is a short "started" entry in `HANDOFF.md`: the task and the files or folders you expect to change.
-3. Push and open a draft pull request into `dev` right away, with the same list in its description. Then do the work.
-4. If an open pull request already lists those files, stop and ask the owner.
+3. Push and open a draft pull request into `dev` right away, with the same list in its description and a title starting `[Codex]` or `[Claude]`. Then do the work.
+4. If an open pull request already lists those files, stop and ask the owner. `HANDOFF.md` never counts: both tools add to it.
 
 The other tool sees only what is pushed. Push early and often.
 
@@ -33,11 +37,13 @@ The other tool sees only what is pushed. Push early and often.
 
 ## Before you finish
 
-Add an entry at the top of the list in `HANDOFF.md`, and keep the pull request description current:
+Add an entry at the top of the list in `HANDOFF.md`, headed with the date, tool and branch. Keep the pull request description current and push: only pushed notes are seen.
 
-- **Goal and branch**: the task, the tool and the branch.
-- **Changes**: files, behavior and any settings changed outside the repository.
+- **Status**: working, done, or waiting on the owner.
+- **Task**: what and why.
+- **Files**: files, behavior and any setting changed outside the repository.
 - **Verified**: checks and results. Say what was only simulated.
-- **Next**: the first unfinished step, any blocker and any decision for the owner.
+- **Next**: the first unfinished step or blocker.
+- **Needs the owner**: one plain line, or "nothing".
 
 Notes hold technical context only: no chat transcripts, private data, recordings or keys. A note is not permission to merge, publish, change a privacy rule or widen access.
