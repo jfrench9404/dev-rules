@@ -6,8 +6,9 @@ My rulebook and slash commands for Claude Code, kept in one place and copied int
 
 | File | Purpose |
 | --- | --- |
-| `rules.md` | The always-on rules: privacy, and the dev branch workflow |
+| `rules.md` | The always-on rules: privacy, the dev branch workflow, where a rule belongs, how status is reported and pull requests are named, how a session ends, and when an agent gets its own session |
 | `skills/<name>/SKILL.md` | One slash command each; the folder name is the command |
+| `handoff/` | Starter `AGENTS.md` and `HANDOFF.md`, so Codex and Claude can leave each other notes in a project |
 | `sync.sh` | Copies the rules and commands into a repo, or into `~/.claude` |
 | `CLAUDE.md` | Loads the rules when working in this repo, and explains the layout to Claude |
 
@@ -18,6 +19,15 @@ My rulebook and slash commands for Claude Code, kept in one place and copied int
 | `/get-issue <number>` | Reads a GitHub issue, restates it, implements it on a dev branch, verifies it and reports back |
 | `/privacy-check` | Asks whether private information is involved, then lays out the project's privacy features and records them in `PRIVACY.md` |
 | `/promote` | Verifies the dev branch, shows what is going to `main`, and merges it once I say yes |
+| `/new-project` | Sets up a new project: privacy questions first, then the dev branch, synced rulebook, project notes and a `tracked-project` session (with its `group:` tag) so the briefings include it |
+| `/wrap-up` | Closes a session: ties up loose ends, then delivers a PDF status report (to-do table on page 1, then a grouped section per project with what the next session should tackle) |
+
+## Two layers
+
+- **Shared:** this repo. General habits that apply to every project, nothing project-specific. It is public, so nothing private goes in it.
+- **Project:** each repo's own `CLAUDE.md`, below the `@.claude/dev-rules.md` import line. What the project is, where it stands, and rules only it needs. `sync.sh` only appends the import line, so these survive a re-sync.
+
+A change here reaches a project only when you re-sync that repo and merge the result.
 
 ## Using it
 
@@ -31,7 +41,7 @@ cd /path/to/other-repo
 git add .claude CLAUDE.md && git commit -m "Sync dev-rules"
 ```
 
-This writes `.claude/dev-rules.md` and `.claude/skills/*`, and adds one `@.claude/dev-rules.md` line to the repo's `CLAUDE.md` (creating it if needed). Existing contents of `CLAUDE.md` are left alone. Commit it on the repo's dev branch.
+This writes `.claude/dev-rules.md` and `.claude/skills/*`, and adds one `@.claude/dev-rules.md` line to the repo's `CLAUDE.md` (creating it if needed). Existing contents of `CLAUDE.md` are left alone. A repo with no `AGENTS.md` or `HANDOFF.md` also gets the starter ones; existing ones are never touched. Commit it on the repo's dev branch.
 
 **For all local repos on one machine:**
 
