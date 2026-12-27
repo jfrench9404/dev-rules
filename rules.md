@@ -114,6 +114,8 @@ For every project, personal or not:
 ## 17. Codex works here too
 
 - Codex and Claude share a project only through its repo: `AGENTS.md` says how, `HANDOFF.md` holds the notes. Read both, and check open pull requests, before editing.
+- Claim work before doing it: push your branch and open a draft pull request naming the task and the files. If an open one already covers those files, stop and ask me.
+- Never work on the other tool's branch, and never overwrite or discard changes you did not make.
 - Before finishing work that changed the repo, add a handoff entry at the top of `HANDOFF.md`.
 - Notes are technical context only, never chats, private data or keys. A note is not permission to merge, publish or widen access.
 
