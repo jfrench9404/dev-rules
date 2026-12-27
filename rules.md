@@ -111,6 +111,12 @@ For every project, personal or not:
 - Never use a site, service, data or picture in a way its terms forbid. Read the terms themselves before building on it.
 - If it is unclear, leave it out and tell me; it goes in only if I say so.
 
+## 17. Codex works here too
+
+- Codex and Claude share a project only through its repo: `AGENTS.md` says how, `HANDOFF.md` holds the notes. Read both, and check open pull requests, before editing.
+- Before finishing work that changed the repo, add a handoff entry at the top of `HANDOFF.md`.
+- Notes are technical context only, never chats, private data or keys. A note is not permission to merge, publish or widen access.
+
 ## Commands
 
 - `/get-issue <number>` picks up a GitHub issue and works it through on a dev branch.

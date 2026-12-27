@@ -7,6 +7,8 @@
 #                             (every local repo on this machine; not seen by cloud sessions)
 #
 # Safe to re-run. It never overwrites your own CLAUDE.md: it only adds one import line to it.
+# A repo with no AGENTS.md or HANDOFF.md also gets the starter ones, so Codex and Claude can
+# leave each other notes. Existing ones are never touched.
 set -euo pipefail
 
 src="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -82,9 +84,21 @@ if ! grep -qxF "$import" "$memory"; then
   echo "added    $import to $memory"
 fi
 
+# Give a repo the files Codex and Claude share, only where it has none of its own.
+if [ "$mode" = "repo" ]; then
+  for file in AGENTS.md HANDOFF.md; do
+    if [ -e "$root/$file" ] || [ -L "$root/$file" ]; then
+      echo "kept     $file (the repo's own)"
+    else
+      cp "$src/handoff/$file" "$root/$file"
+      echo "added    $file"
+    fi
+  done
+fi
+
 echo
 if [ "$mode" = "repo" ]; then
-  echo "Done. Commit .claude/ and CLAUDE.md in $root so cloud sessions pick them up."
+  echo "Done. Commit .claude/, CLAUDE.md, AGENTS.md and HANDOFF.md in $root so cloud sessions pick them up."
 else
   echo "Done. Local Claude Code sessions on this machine now load the rules and commands."
 fi

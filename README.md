@@ -8,6 +8,7 @@ My rulebook and slash commands for Claude Code, kept in one place and copied int
 | --- | --- |
 | `rules.md` | The always-on rules: privacy, the dev branch workflow, where a rule belongs, how status is reported and pull requests are named, how a session ends, and when an agent gets its own session |
 | `skills/<name>/SKILL.md` | One slash command each; the folder name is the command |
+| `handoff/` | Starter `AGENTS.md` and `HANDOFF.md`, so Codex and Claude can leave each other notes in a project |
 | `sync.sh` | Copies the rules and commands into a repo, or into `~/.claude` |
 | `CLAUDE.md` | Loads the rules when working in this repo, and explains the layout to Claude |
 
@@ -40,7 +41,7 @@ cd /path/to/other-repo
 git add .claude CLAUDE.md && git commit -m "Sync dev-rules"
 ```
 
-This writes `.claude/dev-rules.md` and `.claude/skills/*`, and adds one `@.claude/dev-rules.md` line to the repo's `CLAUDE.md` (creating it if needed). Existing contents of `CLAUDE.md` are left alone. Commit it on the repo's dev branch.
+This writes `.claude/dev-rules.md` and `.claude/skills/*`, and adds one `@.claude/dev-rules.md` line to the repo's `CLAUDE.md` (creating it if needed). Existing contents of `CLAUDE.md` are left alone. A repo with no `AGENTS.md` or `HANDOFF.md` also gets the starter ones; existing ones are never touched. Commit it on the repo's dev branch.
 
 **For all local repos on one machine:**
 
